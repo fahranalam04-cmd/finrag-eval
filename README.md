@@ -136,7 +136,7 @@ significant on answer-level faithfulness (paired bootstrap diff +0.0004, p=0.99,
 Single-query `/answer` generation latency (batch 1, top-5) was 6.95 s p50 over only 5 queries. Peak
 VRAM was 4.15 GB.
 
-What the outputs show (counts are for top-5; details are in `INTERVIEW_NOTES.md`):
+What the outputs show (counts are for top-5):
 - **When the model cites, the ids are real.** 97% of cited ids were in the prompt. The rest are
   mostly the prompt's example id `[doc12345]` copied into 3 answers.
 - **The main failure is missing citations, not invented content.** 80 of 131 answers cite nothing.
